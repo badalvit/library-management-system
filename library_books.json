@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "title": "Fire & Blood",
+        "author": "George R.R. Martin",
+        "year": "2018",
+        "available": true
+    },
+    {
+        "id": 2,
+        "title": "A Game of Thrones",
+        "author": "George R.R. Martin",
+        "year": "1996",
+        "available": true
+    },
+    {
+        "id": 3,
+        "title": "The war of the worlds",
+        "author": "H.G. Wells",
+        "year": "1898",
+        "available": true
+    },
+    {
+        "id": 4,
+        "title": "Crime and Punishment",
+        "author": "Fyodor Dostoevsky",
+        "year": "1866",
+        "available": true
+    },
+    {
+        "id": 5,
+        "title": "A Knight of the Seven Kingdoms",
+        "author": "George R.R. Martin",
+        "year": "2015",
+        "available": true
+    }
+]
